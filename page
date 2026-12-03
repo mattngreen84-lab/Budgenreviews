@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budgen Motors — Leave a Google Review</title>
+  <style>
+    :root {
+      --navy: #0B2239;
+      --navy-dark: #071626;
+      --crimson: #C8102E;
+      --bg: #F4F6F9;
+      --card: #FFFFFF;
+      --text: #111827;
+      --muted: #4B5563;
+      --border: #E5E7EB;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      background: var(--card);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(11, 34, 57, 0.12);
+      align-self: flex-start;
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+      color: #FFFFFF;
+      padding: 28px 24px;
+      text-align: center;
+      border-bottom: 4px solid var(--crimson);
+    }
+
+    .header h1 {
+      font-size: 1.5rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .header p {
+      font-size: 0.95rem;
+      color: #E2E8F0;
+    }
+
+    .stars {
+      color: #FBBF24;
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    .links {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .brand-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      background: var(--bg);
+      color: var(--navy);
+      border: 1.5px solid var(--border);
+      border-left: 5px solid var(--crimson);
+      border-radius: 10px;
+      padding: 16px 18px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
+    }
+
+    .brand-btn:hover,
+    .brand-btn:focus {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      transform: translateY(-1px);
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .brand-btn:hover .brand-sub,
+    .brand-btn:focus .brand-sub {
+      color: #CBD5E1;
+    }
+
+    .arrow {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-left: 12px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 0 20px 22px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <h1>Budgen Motors</h1>
+      <p>Select the brand or site you visited to leave a quick Google review</p>
+    </header>
+
+    <section class="links" aria-label="Google review links by brand">
+      <a class="brand-btn" href="https://share.google/4djcg4F11PONGrZUj" target="_blank" rel="noopener noreferrer">
+        <span>
+          Brand / Site 1
+          <span class="brand-sub">Tap to open Google review page</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="brand-btn" href="REPLACE_WITH_BRAND_2_LINK" target="_blank" rel="noopener noreferrer">
+        <span>
+          Brand / Site 2
+          <span class="brand-sub">Tap to open Google review page</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="brand-btn" href="REPLACE_WITH_BRAND_3_LINK" target="_blank" rel="noopener noreferrer">
+        <span>
+          Brand / Site 3
+          <span class="brand-sub">Tap to open Google review page</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="brand-btn" href="REPLACE_WITH_BRAND_4_LINK" target="_blank" rel="noopener noreferrer">
+        <span>
+          Brand / Site 4
+          <span class="brand-sub">Tap to open Google review page</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="brand-btn" href="REPLACE_WITH_BRAND_5_LINK" target="_blank" rel="noopener noreferrer">
+        <span>
+          Brand / Site 5
+          <span class="brand-sub">Tap to open Google review page</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="brand-btn" href="REPLACE_WITH_BRAND_6_LINK" target="_blank" rel="noopener noreferrer">
+        <span>
+          Brand / Site 6
+          <span class="brand-sub">Tap to open Google review page</span>
+        </span>
+        <span class="arrow">→</span>
+      </a>
+    </section>
+
+    <p class="footer">Thank you for choosing Budgen Motors — takes less than 30 seconds.</p>
+  </main>
+</body>
+</html>
